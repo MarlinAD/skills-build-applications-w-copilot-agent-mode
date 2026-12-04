@@ -1,5 +1,9 @@
-import { Router } from 'express';
-import { createActivity, createTeam, getLeaderboard, listActivities, listTeams, suggestWorkouts } from '../services/octofitService.js';
+import { 
+  Router 
+} from 'express';
+import { 
+  createActivity, createTeam, getLeaderboard, listActivities, listTeams, suggestWorkouts 
+} from '../services/octofitService.js';
 
 export const apiRouter = Router();
 
