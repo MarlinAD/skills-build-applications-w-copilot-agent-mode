@@ -1,5 +1,9 @@
-import { connectDatabase, disconnectDatabase } from '../config/database.js';
-import { Activity, Team, User, Workout } from '../models/index.js';
+import { 
+  connectDatabase, disconnectDatabase 
+} from '../config/database.js';
+import { 
+  Activity, Team, User, Workout 
+} from '../models/index.js';
 
 // Seed stable demo records without clearing data owned by the application.
 async function upsertDemoUser(name: string, email: string, teamId: InstanceType<typeof Team>['_id'], fitnessGoal: string) {
